@@ -21,7 +21,7 @@ import torch
 
 from lib import DEV, Key, Results, groups_for, haar_orthogonal
 
-SCRATCH = "/tmp/claude-0/-home-claude/6d3e1636-a8a5-5a4a-b511-7193c9bddfc8/scratchpad/agent_mt"
+SCRATCH = os.environ.get("PURLOCK_SCRATCH", os.path.join("cache", "marianmt"))
 
 
 # ---------------------------------------------------------------- embeddings / generation
