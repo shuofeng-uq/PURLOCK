@@ -1,0 +1,9 @@
+# Minimal environment for the projection-decoder attack (run_projection_attack.py via rerun3.sh / new_server.sh);
+# requirements-full.txt lists the packages of all experiments.
+# PyPI torch wheels bundle CUDA 12; for an old driver (CUDA 11.x) install torch/torchvision from
+# https://download.pytorch.org/whl/cu118 first and then run `pip install -r requirements.txt` for the rest.
+torch>=2.1
+torchvision>=0.16
+numpy
+scipy
+Pillow

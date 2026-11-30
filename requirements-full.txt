@@ -1,0 +1,16 @@
+# All experiments (run_all.sh, rerun*.sh).  requirements.txt is the minimal subset for the projection-decoder attack.
+torch>=2.1
+torchvision>=0.16
+numpy
+scipy
+scikit-learn
+Pillow
+transformers
+datasets
+sentencepiece
+sacrebleu
+opacus
+yfinance
+matplotlib
+lpips
+# FHE baseline only (run_fhe.py): concrete-ml

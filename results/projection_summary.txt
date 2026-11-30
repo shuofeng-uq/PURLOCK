@@ -1,0 +1,10 @@
+run                                       n  dims         PSNR           SSIM           NMSE  transcript_diff / scale
+cifar10/projection/mean_image             1     0   12.7+- 0.0   0.131+-0.000   1.479+-0.000  
+cifar10/projection/with_key               1  6144   24.5+- 0.0   0.815+-0.000   0.099+-0.000  
+cifar10/projection/full_r16               3    48   13.3+- 0.1   0.183+-0.002   1.306+-0.021  1.67e-05 / 29.4
+cifar10/projection/full_r32               3    96   14.4+- 0.0   0.258+-0.002   0.989+-0.002  1.03e-05 / 21.5
+cifar10/projection/full_r64               3   192   16.0+- 0.0   0.343+-0.001   0.686+-0.001  9.30e-06 / 15.7
+cifar10/projection/no_dual_r16            3    16   12.4+- 0.1   0.126+-0.005   1.618+-0.028  1.31e-06 / 2.22
+cifar10/projection/no_dual_r32            3    32   12.8+- 0.1   0.149+-0.004   1.474+-0.041  1.49e-06 / 2.61
+cifar10/projection/no_dual_r64            3    64   13.6+- 0.1   0.197+-0.002   1.200+-0.019  2.26e-06 / 2.3
+cifar10/projection/no_lr                  3   512   18.5+- 0.1   0.508+-0.002   0.380+-0.005  6.23e-06 / 4.66

@@ -1,0 +1,215 @@
+{
+ "config": {},
+ "runs": {
+  "cifar10/resnet18/ablation/full": {
+   "0": {
+    "authorized_acc": 0.7389000058174133,
+    "plain_acc": 0.7353999614715576,
+    "key_oblivious_acc": 0.10449999570846558,
+    "inversion_nmse": 4.5035271644592285,
+    "inversion_psnr": 8.029336929321289,
+    "inversion_ssim": 0.028202014043927193
+   },
+   "1": {
+    "authorized_acc": 0.7263000011444092,
+    "plain_acc": 0.7254999876022339,
+    "key_oblivious_acc": 0.07519999891519547,
+    "inversion_nmse": 5.159396171569824,
+    "inversion_psnr": 7.539879322052002,
+    "inversion_ssim": 0.030674545094370842
+   },
+   "2": {
+    "authorized_acc": 0.7152999639511108,
+    "plain_acc": 0.7215999960899353,
+    "key_oblivious_acc": 0.10080000013113022,
+    "inversion_nmse": 5.201889514923096,
+    "inversion_psnr": 7.50546932220459,
+    "inversion_ssim": 0.03388014808297157
+   },
+   "3": {
+    "authorized_acc": 0.7110999822616577,
+    "plain_acc": 0.752299964427948,
+    "key_oblivious_acc": 0.10239999741315842,
+    "inversion_nmse": 5.145627021789551,
+    "inversion_psnr": 7.41959810256958,
+    "inversion_ssim": 0.024911757558584213
+   },
+   "4": {
+    "authorized_acc": 0.7404999732971191,
+    "plain_acc": 0.748199999332428,
+    "key_oblivious_acc": 0.08590000122785568,
+    "inversion_nmse": 5.423299312591553,
+    "inversion_psnr": 7.345024585723877,
+    "inversion_ssim": 0.03613680973649025
+   }
+  },
+  "cifar10/resnet18/ablation/no_dr": {
+   "0": {
+    "authorized_acc": 0.7408999800682068,
+    "plain_acc": 0.7353999614715576,
+    "key_oblivious_acc": 0.11089999973773956,
+    "inversion_nmse": 4.57938814163208,
+    "inversion_psnr": 8.054039001464844,
+    "inversion_ssim": 0.03465968370437622
+   },
+   "1": {
+    "authorized_acc": 0.7495999932289124,
+    "plain_acc": 0.7254999876022339,
+    "key_oblivious_acc": 0.08639999479055405,
+    "inversion_nmse": 5.300629615783691,
+    "inversion_psnr": 7.4288249015808105,
+    "inversion_ssim": 0.030176416039466858
+   },
+   "2": {
+    "authorized_acc": 0.7364999651908875,
+    "plain_acc": 0.7215999960899353,
+    "key_oblivious_acc": 0.10579999536275864,
+    "inversion_nmse": 4.881056785583496,
+    "inversion_psnr": 7.766249179840088,
+    "inversion_ssim": 0.03889085724949837
+   },
+   "3": {
+    "authorized_acc": 0.7346000075340271,
+    "plain_acc": 0.752299964427948,
+    "key_oblivious_acc": 0.09910000115633011,
+    "inversion_nmse": 5.129688739776611,
+    "inversion_psnr": 7.531772613525391,
+    "inversion_ssim": 0.03538868948817253
+   },
+   "4": {
+    "authorized_acc": 0.7511999607086182,
+    "plain_acc": 0.748199999332428,
+    "key_oblivious_acc": 0.08449999988079071,
+    "inversion_nmse": 5.66162633895874,
+    "inversion_psnr": 7.150248050689697,
+    "inversion_ssim": 0.03304069861769676
+   }
+  },
+  "cifar10/resnet18/ablation/no_dual": {
+   "0": {
+    "authorized_acc": 0.7928999662399292,
+    "plain_acc": 0.7906000018119812,
+    "key_oblivious_acc": 0.10920000076293945,
+    "inversion_nmse": 3.0485172271728516,
+    "inversion_psnr": 9.666818618774414,
+    "inversion_ssim": 0.060693155974149704
+   },
+   "1": {
+    "authorized_acc": 0.7883999943733215,
+    "plain_acc": 0.7767999768257141,
+    "key_oblivious_acc": 0.12729999423027039,
+    "inversion_nmse": 2.4606199264526367,
+    "inversion_psnr": 10.661532402038574,
+    "inversion_ssim": 0.0735006183385849
+   },
+   "2": {
+    "authorized_acc": 0.7877999544143677,
+    "plain_acc": 0.7901999950408936,
+    "key_oblivious_acc": 0.12719999253749847,
+    "inversion_nmse": 3.0440046787261963,
+    "inversion_psnr": 9.69011402130127,
+    "inversion_ssim": 0.05848247557878494
+   },
+   "3": {
+    "authorized_acc": 0.795699954032898,
+    "plain_acc": 0.7881999611854553,
+    "key_oblivious_acc": 0.08349999785423279,
+    "inversion_nmse": 2.6543686389923096,
+    "inversion_psnr": 10.2106351852417,
+    "inversion_ssim": 0.06404384225606918
+   },
+   "4": {
+    "authorized_acc": 0.7888000011444092,
+    "plain_acc": 0.7912999987602234,
+    "key_oblivious_acc": 0.08259999752044678,
+    "inversion_nmse": 2.5680992603302,
+    "inversion_psnr": 10.39232349395752,
+    "inversion_ssim": 0.06876217573881149
+   }
+  },
+  "cifar10/resnet18/ablation/no_op": {
+   "0": {
+    "authorized_acc": 0.7598999738693237,
+    "plain_acc": 0.7353999614715576,
+    "key_oblivious_acc": 0.3155999779701233,
+    "inversion_nmse": 1.1071728467941284,
+    "inversion_psnr": 13.96884536743164,
+    "inversion_ssim": 0.49114179611206055
+   },
+   "1": {
+    "authorized_acc": 0.7533999681472778,
+    "plain_acc": 0.7254999876022339,
+    "key_oblivious_acc": 0.33739998936653137,
+    "inversion_nmse": 4.108648777008057,
+    "inversion_psnr": 8.556961059570312,
+    "inversion_ssim": 0.14784137904644012
+   },
+   "2": {
+    "authorized_acc": 0.7531999945640564,
+    "plain_acc": 0.7215999960899353,
+    "key_oblivious_acc": 0.4916999936103821,
+    "inversion_nmse": 1.6243999004364014,
+    "inversion_psnr": 12.432754516601562,
+    "inversion_ssim": 0.4612177014350891
+   },
+   "3": {
+    "authorized_acc": 0.7687000036239624,
+    "plain_acc": 0.752299964427948,
+    "key_oblivious_acc": 0.5011000037193298,
+    "inversion_nmse": 0.6232907772064209,
+    "inversion_psnr": 16.41928482055664,
+    "inversion_ssim": 0.5275484323501587
+   },
+   "4": {
+    "authorized_acc": 0.7325999736785889,
+    "plain_acc": 0.748199999332428,
+    "key_oblivious_acc": 0.3840999901294708,
+    "inversion_nmse": 5.659738540649414,
+    "inversion_psnr": 7.192439079284668,
+    "inversion_ssim": 0.05771537870168686
+   }
+  },
+  "cifar10/resnet18/ablation/no_lr": {
+   "0": {
+    "authorized_acc": 0.7224999666213989,
+    "plain_acc": 0.7404999732971191,
+    "key_oblivious_acc": 0.08630000054836273,
+    "inversion_nmse": 4.5035271644592285,
+    "inversion_psnr": 8.029336929321289,
+    "inversion_ssim": 0.028202014043927193
+   },
+   "1": {
+    "authorized_acc": 0.715999960899353,
+    "plain_acc": 0.7221999764442444,
+    "key_oblivious_acc": 0.0697999969124794,
+    "inversion_nmse": 5.159396171569824,
+    "inversion_psnr": 7.539879322052002,
+    "inversion_ssim": 0.030674545094370842
+   },
+   "2": {
+    "authorized_acc": 0.7098999619483948,
+    "plain_acc": 0.6882999539375305,
+    "key_oblivious_acc": 0.10849999636411667,
+    "inversion_nmse": 5.201889514923096,
+    "inversion_psnr": 7.50546932220459,
+    "inversion_ssim": 0.03388014808297157
+   },
+   "3": {
+    "authorized_acc": 0.724399983882904,
+    "plain_acc": 0.7340999841690063,
+    "key_oblivious_acc": 0.09529999643564224,
+    "inversion_nmse": 5.145627021789551,
+    "inversion_psnr": 7.41959810256958,
+    "inversion_ssim": 0.024911757558584213
+   },
+   "4": {
+    "authorized_acc": 0.710599958896637,
+    "plain_acc": 0.7287999987602234,
+    "key_oblivious_acc": 0.08919999748468399,
+    "inversion_nmse": 5.423299312591553,
+    "inversion_psnr": 7.345024585723877,
+    "inversion_ssim": 0.03613680973649025
+   }
+  }
+ }
+}
