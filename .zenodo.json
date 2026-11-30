@@ -1,0 +1,16 @@
+{
+  "title": "PURLOCK: Enforcing Purpose Limitation for Neural Network Training (source code)",
+  "upload_type": "software",
+  "description": "Source code and experiment results for the paper \"Enforcing Purpose Limitation for Neural Network Training\" (IEEE Transactions on Information Forensics and Security). PURLOCK lets a data owner release locked features that can only be used to train the declared model: a frozen feature extractor is run once, the released feature levels are obfuscated with secret Haar-random orthogonal keys and a secret dimension reweighting, and the first low-rank layers of the authorized task module are purified so that the declared model trains on the obfuscated features exactly as on the plaintext ones, while key-oblivious models get nothing beyond feature norms. The repository contains the utility, security, ablation, attack, differential-privacy baseline, time-series, machine-translation and FHE comparison scripts, together with the result files used in the paper.",
+  "creators": [
+    {"name": "Liu, Shuofeng", "affiliation": "RMIT University, Australia"},
+    {"name": "Ma, Mengyao", "affiliation": "University of New South Wales, Australia"},
+    {"name": "Wang, Zihan", "affiliation": "The University of Queensland, Australia"},
+    {"name": "Xue, Minhui", "affiliation": "CSIRO's Data61, Australia"},
+    {"name": "Bai, Guangdong", "affiliation": "City University of Hong Kong"}
+  ],
+  "keywords": ["purpose limitation", "privacy-preserving machine learning", "feature obfuscation", "data protection", "neural network training"],
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng"
+}
