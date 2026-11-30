@@ -1,6 +1,6 @@
 # PURLOCK: Enforcing Purpose Limitation for Neural Network Training
 
-Code for the paper *Enforcing Purpose Limitation for Neural Network Training* (Shuofeng Liu, Mengyao Ma, Zihan Wang, Minhui Xue, Guangdong Bai; IEEE Transactions on Information Forensics and Security).
+Code for the paper *Enforcing Purpose Limitation for Neural Network Training* (Shuofeng Liu, Mengyao Ma, Zihan Wang, Minhui Xue, Guangdong Bai; IEEE Transactions on Information Forensics and Security (TIFS)).
 
 PURLOCK lets a data owner release *locked* features that can only be used to train the declared model: the owner runs a frozen feature extraction module `N_f` once, obfuscates the two released feature levels with secret Haar-random orthogonal keys and a secret dimension reweighting, and purifies the first low-rank layers of the task module `N_t` so that the declared model trains on the obfuscated features exactly as it would on the plaintext ones, while key-oblivious models get nothing beyond feature norms.
 
